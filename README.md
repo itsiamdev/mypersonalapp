@@ -1,11 +1,74 @@
-# Sample Snack app
+﻿# Personal Portfolio App
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+A React Native + Expo project for a personal developer portfolio.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## Description
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+This mobile portfolio app is built with React Native and Expo. It includes screens for:
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+- Home
+- Projects
+- Skills
+- Blog
+- Certifications
+- Contact
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+The app uses a tab bar navigation as well as stack navigation for article pages.
+
+## Technologies
+
+- Expo
+- React Native
+- React Navigation
+- Expo Vector Icons
+- React Native Gesture Handler
+
+## Installation
+
+1. Clone the repository:
+   ```bash
+   git clone <URL_REPOSITORY>
+   cd mypersonalapp
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+## Running the App
+
+- For development with Expo:
+  ```bash
+  npm start
+  ```
+- For Android:
+  ```bash
+  npm run android
+  ```
+- For iOS:
+  ```bash
+  npm run ios
+  ```
+- For web:
+  ```bash
+  npm run web
+  ```
+
+## File Structure
+
+- `App.jsx` - the main React Native app entry point
+- `index.js` - registers the main Expo component
+- `screens/` - app screens
+- `assets/` - icons and images used in the app
+
+## Note
+
+The app should be run through Expo to work correctly. If you encounter a white screen, clear the Expo cache with:
+
+```bash
+expo start -c
+```
+
+## License
+
+This project is licensed under the MIT License.
